@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="380" viewBox="0 0 1120 380" role="img" aria-labelledby="title"><title id="title">Tanish Chauhan — Models. Machines. Stories. Computer Science at UT Austin.</title><rect width="1120" height="380" rx="16" fill="#142522"/><path d="M661 29v322" stroke="#47625a" stroke-width="1"/><text x="42" y="45" font-family="'Courier New', monospace" font-size="15" font-weight="400" fill="#c2d0be" letter-spacing="1.5">COMPUTER SCIENCE / UT AUSTIN</text><text x="36" y="154" font-family="Arial, Helvetica, sans-serif" font-size="113" font-weight="900" fill="#fbf3e4" letter-spacing="-6">TANISH</text><text x="36" y="256" font-family="Arial, Helvetica, sans-serif" font-size="106" font-weight="900" fill="#fbf3e4" letter-spacing="-6">CHAUHAN</text><text x="43" y="307" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500" fill="#fbf3e4" >Models. Machines. Stories.</text><text x="43" y="344" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#c2d0be" >ML systems  /  robotics  /  creative software</text><path d="M768 115c-56 9-64 100-10 124s110-34 172 13 130 13 119-51-33-118-109-104" stroke="#e67950" stroke-width="3" fill="none"/><circle cx="767" cy="115" r="5" fill="#e67950"/><circle cx="940" cy="97" r="5" fill="#e67950"/><g transform="translate(727 52) scale(0.78)" stroke="#213632" stroke-width="2" fill="none">
+      <path d="M16 -8v8 M16 88v8 M-8 16h8 M88 16h8"/><path d="M32 -8v8 M32 88v8 M-8 32h8 M88 32h8"/><path d="M48 -8v8 M48 88v8 M-8 48h8 M88 48h8"/><path d="M64 -8v8 M64 88v8 M-8 64h8 M88 64h8"/><path d="M80 -8v8 M80 88v8 M-8 80h8 M88 80h8"/><rect width="88" height="88" rx="8" fill="#e7b96e"/>
+      <rect x="18" y="18" width="52" height="52" rx="3"/>
+      <path d="M30 33h28M30 44h28M30 55h17"/>
+    </g><g transform="translate(898 91) scale(1.02)" stroke="#213632" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="67" cy="184" rx="63" ry="10" fill="#213632" opacity=".10" stroke="none"/>
+      <path d="M61 137V47" fill="none" stroke-width="13"/>
+      <path d="M61 137V47" fill="none" stroke="#e9eee2" stroke-width="7"/>
+      <path d="M67 86h49v31" fill="none" stroke-width="10"/>
+      <path d="M67 86h49v31" fill="none" stroke="#e9eee2" stroke-width="5"/>
+      <path d="M107 116v15m17-15v15m-17 0 5 5m12-5-5 5" fill="none"/>
+      <rect x="34" y="17" width="55" height="33" rx="9" fill="#e9eee2"/>
+      <rect x="42" y="25" width="39" height="17" rx="5" fill="#213632"/>
+      <circle cx="52" cy="33" r="3" fill="#e67950" stroke="none"/>
+      <circle cx="71" cy="33" r="3" fill="#e67950" stroke="none"/>
+      <path d="M61 17V7" fill="none"/><circle cx="61" cy="5" r="4" fill="#e67950"/>
+      <path d="M26 140h73l20 21v14H7v-14z" fill="#e9eee2"/>
+      <path d="M20 159h86" fill="none"/><rect x="40" y="145" width="39" height="8" rx="3" fill="#e67950" stroke="none"/>
+      <circle cx="27" cy="175" r="12" fill="#213632"/><circle cx="99" cy="175" r="12" fill="#213632"/>
+      <circle cx="27" cy="175" r="4" fill="#e9eee2" stroke="none"/><circle cx="99" cy="175" r="4" fill="#e9eee2" stroke="none"/>
+    </g><g transform="translate(730 248) scale(0.96)" stroke="#213632" stroke-width="2" stroke-linejoin="round">
+      <path d="M0 8Q29 -5 58 11Q87 -5 116 8v74Q87 69 58 86Q29 69 0 82Z" fill="#f5d9a1"/>
+      <path d="M58 11v75M10 23q19-7 37 1m-37 12q19-7 37 1m-37 12q19-7 37 1m21-26q18-7 37-1m-37 13q18-7 37-1m-37 13q18-7 37-1" fill="none"/>
+      <path d="m78 52 5 10 11 2-8 7 2 11-10-6-10 6 2-11-8-7 11-2Z" fill="#e36944" stroke-width="1.5"/>
+    </g><text x="885" y="325" font-family="'Courier New', monospace" font-size="12" font-weight="400" fill="#c2d0be" >build / observe / understand</text></svg>

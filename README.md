@@ -1,31 +1,42 @@
-# Tanish Chauhan
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TanishC4444/TanishC4444/main/assets/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/TanishC4444/TanishC4444/main/assets/header-light.svg" alt="Tanish Chauhan — Models. Machines. Stories. Computer Science at UT Austin." width="100%">
+</picture>
 
-**Computer Science at UT Austin · ML systems · Robotics · Applied AI**
+I build tools for **language-model inference**, **robot experimentation**, and **creative work**. I'm interested in what happens between a model and a useful system: how it runs, how we interact with it, and how we know it works.
 
-I build tools for language-model inference, robot experimentation, and creative work. I’m interested in the whole path from a model to a useful system: how it runs, how people interact with it, and how we measure what it actually does.
+**[Explore my work](https://github.com/TanishC4444/TanishC4444/blob/main/WORK.md)** &nbsp; / &nbsp; [HRC contributions](https://github.com/TanishC4444/TanishC4444/blob/main/contributions/HRC.md) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/tanish-chauhan-365697356/)
 
-[LinkedIn](https://www.linkedin.com/in/tanish-chauhan-365697356/) · [Work overview](WORK.md) · [HRC contributions](contributions/HRC.md)
+## Things I'm building
 
-## Selected projects
+<p>
+  <a href="https://github.com/TanishC4444/GH-INFERENCE"><img src="https://raw.githubusercontent.com/TanishC4444/TanishC4444/main/assets/inference.svg" alt="GH-INFERENCE — quantized language models on GitHub Actions. Source and quick start." width="49%"></a>
+  <a href="https://github.com/TanishC4444/TanishC4444/blob/main/contributions/HRC.md"><img src="https://raw.githubusercontent.com/TanishC4444/TanishC4444/main/assets/robotics.svg" alt="HRC — Stretch 4 movement experiments, sensor interfaces, and my contribution record." width="49%"></a>
+  <a href="https://github.com/TanishC4444/ParaMyth"><img src="https://raw.githubusercontent.com/TanishC4444/TanishC4444/main/assets/paramyth.svg" alt="ParaMyth — a story atlas and workspace for building imagined worlds. Source and preview." width="49%"></a>
+  <a href="https://github.com/TanishC4444/LHNT_NeuroAI/tree/vla-navigation-bench/VLA/NavigationBench"><img src="https://raw.githubusercontent.com/TanishC4444/TanishC4444/main/assets/navigation.svg" alt="VLA Navigation Bench — offline video-to-action evaluation with inspectable traces." width="49%"></a>
+</p>
 
-| Project | What I’m building | Explore |
-| --- | --- | --- |
-| **GH-INFERENCE** | A Python interface for running quantized language models on GitHub Actions, including multiple prompts with one model load. | [Source and quick start](https://github.com/TanishC4444/GH-INFERENCE) · [Package verification](https://github.com/TanishC4444/GH-INFERENCE/blob/main/verification-results/pypi-0.6.4.json) |
-| **ParaMyth** | A storytelling workspace connecting a searchable story atlas, manuscript development, generation, and production planning. | [Source and preview](https://github.com/TanishC4444/ParaMyth) · [Pipeline](https://github.com/TanishC4444/ParaMyth/blob/main/docs/pipeline/README.md) |
-| **VLA Navigation Bench** | An offline video-to-action evaluation pipeline for three navigation scenarios, with prepared observations, model adapters, and inspectable traces. Live model comparisons are the next stage. | [Benchmark](https://github.com/TanishC4444/LHNT_NeuroAI/tree/vla-navigation-bench/VLA/NavigationBench) · [Findings](https://github.com/TanishC4444/LHNT_NeuroAI/blob/vla-navigation-bench/VLA/NavigationBench/docs/findings.md) |
+**A closer look:** [GH-INFERENCE package verification](https://github.com/TanishC4444/GH-INFERENCE/blob/main/verification-results/pypi-0.6.4.json) · [ParaMyth pipeline](https://github.com/TanishC4444/ParaMyth/blob/main/docs/pipeline/README.md) · [VLA findings and limitations](https://github.com/TanishC4444/LHNT_NeuroAI/blob/vla-navigation-bench/VLA/NavigationBench/docs/findings.md)
 
-## Research and contributions
+## At the lab bench
 
-**HRC robotics study — Stretch 4.** I contribute hardware experiment tooling, movement baseline and correction tests, camera/LiDAR observation interfaces, and an agent console with visual memory and experiment records. [Contribution summary and source links](contributions/HRC.md). The underlying study repository is private; its links require access.
+**Stretch 4 / HRC.** Hardware experiment tooling, movement baseline and correction tests, camera/LiDAR interfaces, and an agent console with visual memory and experiment records. [My contribution map →](https://github.com/TanishC4444/TanishC4444/blob/main/contributions/HRC.md) Public summary; linked study sources require access.
 
-**LLM inference profiling with Dooly.** My ongoing work investigates Qwen operation timings, backend/version differences, and the provenance needed to reuse measurements correctly. Current work includes database tracking and investigating rotary-embedding timing anomalies. [Research overview](WORK.md#llm-inference-profiling) · [Upstream Dooly](https://github.com/dooly-project/dooly).
+**LLM inference profiling / Dooly.** Investigating Qwen operation timings, attention-backend and software-version differences, and when recorded measurements can be reused. Analysis and validation are ongoing. [Research notes and scope →](https://github.com/TanishC4444/TanishC4444/blob/main/WORK.md#llm-inference-profiling)
 
-## Software and community
+**Model behavior.** Exploring reasoning, quantization, and self-revision in small language models. [Experimental directions →](https://github.com/TanishC4444/TanishC4444/blob/main/WORK.md#reasoning-and-self-revision)
 
-- [Texas ACM redesign](https://github.com/TanishC4444/texas-acm-redesign): a working website fork with an interactive calendar, resources, and officer tools.
-- [HedgeX](https://github.com/TanishC4444/Hedgex): a local stock-research and paper-trading prototype.
-- [Prosper Eagle Shack](https://github.com/TanishC4444/ProsperEagleShack): a school-store website with a searchable menu and staff tools.
+## Around campus & beyond
 
-At UT Austin, I’m a **Technical Officer with MLDS**, an **Operational Academic Officer with Texas ACM**, and a **Tech Engineer on Longhorn Neurotech’s VLA Autonomous Robot Team**. My reading interests include ML systems and language models.
+**MLDS** — Technical Officer · **Texas ACM** — Operational Academic Officer · **Longhorn Neurotech** — VLA Autonomous Robot Team
 
-[More projects, research directions, and contribution details →](WORK.md)
+More software: [Texas ACM redesign](https://github.com/TanishC4444/texas-acm-redesign) · [HedgeX](https://github.com/TanishC4444/Hedgex) · [Prosper Eagle Shack](https://github.com/TanishC4444/ProsperEagleShack)
+
+<details>
+<summary><strong>The thread through all of this</strong></summary>
+
+GH-INFERENCE and the profiling work ask how models execute under practical constraints. HRC and NeuroAI connect software to observations and actions. ParaMyth turns models into a creative workflow. Across them, I want the implementation to be understandable, the behavior observable, and the evidence reproducible.
+
+[Full project notes, research context, and contribution details →](https://github.com/TanishC4444/TanishC4444/blob/main/WORK.md)
+
+</details>
